@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orçamento: Bateria para o Ministério de Louvor</title>
+<style>
+  :root{
+    --ink:#1f2430; --muted:#646b7a; --line:#e3e5ea; --bg:#f6f4ef; --card:#fff;
+    --accent:#7a4b1f; --accent-soft:#f3e9dd; --ok:#2f6f4f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  .page{max-width:980px;margin:0 auto;padding:40px 28px 60px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:28px}
+  header .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{margin:6px 0 4px;font-size:30px;line-height:1.2}
+  header p{margin:0;color:var(--muted)}
+  .meta{text-align:right;font-size:13px;color:var(--muted);white-space:nowrap}
+  .meta strong{color:var(--ink)}
+
+  .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:34px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat span{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .stat b{display:block;font-size:22px;margin-top:4px;font-variant-numeric:tabular-nums}
+  .stat.total{background:var(--accent);border-color:var(--accent);color:#fff}
+  .stat.total span{color:#f3e9dd}
+
+  h2{font-size:18px;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+  h2 .n{background:var(--accent-soft);color:var(--accent);border-radius:999px;width:28px;height:28px;display:inline-grid;place-items:center;font-size:14px}
+  h2 .sub{margin-left:auto;font-size:14px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .item{display:grid;grid-template-columns:150px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px;break-inside:avoid}
+  .photo{width:150px;height:150px;border-radius:8px;background:#fafafa;border:1px dashed #cfd3da;display:grid;place-items:center;overflow:hidden;position:relative;cursor:pointer}
+  .photo img{width:100%;height:100%;object-fit:contain;background:#fff}
+  .photo .ph{text-align:center;color:#9aa0ab;font-size:12px;padding:8px}
+  .photo .ph svg{width:46px;height:46px;display:block;margin:0 auto 6px;opacity:.7}
+  .photo input{display:none}
+  .info h3{margin:0 0 4px;font-size:16px}
+  .info p{margin:0 0 8px;color:var(--muted);font-size:13.5px}
+  .info a{display:inline-block;font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--accent-soft);background:var(--accent-soft);padding:3px 10px;border-radius:999px}
+  .info a:hover{text-decoration:underline}
+  .price{text-align:right;min-width:150px;font-variant-numeric:tabular-nums}
+  .price .v{font-size:19px;font-weight:700}
+  .price .d{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums}
+  th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#faf8f4;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  td.r,th.r{text-align:right}
+  tfoot td{font-weight:700;font-size:16px;background:var(--accent-soft);border-bottom:0}
+
+  .notes{margin-top:30px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;font-size:13.5px;color:var(--muted)}
+  .notes ul{margin:6px 0 0;padding-left:18px}
+  .sign{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px}
+  .sign div{border-top:1px solid var(--ink);padding-top:6px;text-align:center;font-size:13px;color:var(--muted)}
+  .hint{font-size:12px;color:var(--muted);text-align:center;margin-top:24px}
+
+  @media (max-width:700px){
+    header{flex-direction:column;align-items:flex-start}.meta{text-align:left}
+    .summary{grid-template-columns:1fr}
+    .item{grid-template-columns:1fr}.photo{width:100%;height:200px}.price{text-align:left}
+  }
+  @media print{
+    body{background:#fff}.page{padding:0}
+    .hint,.photo .ph small{display:none}
+    .item,.stat,table,.notes{box-shadow:none}
+    a{color:var(--ink)!important}
+    .info a::after{content:" (" attr(href) ")";font-size:9px;word-break:break-all;color:#666}
+    .info a{background:none;border:0;padding:0}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="tag">Ministério de Louvor</div>
+      <h1>Orçamento: Bateria híbrida com silenciamento</h1>
+      <p>Bateria acústica com peles e pratos mudos, convertida em eletrônica por triggers e módulo MIDI.</p>
+    </div>
+  </header>
+
+  <section class="summary">
+    <div class="stat"><span>Bateria e silenciamento</span><b>R$ 4.805,64</b></div>
+    <div class="stat"><span>Eletrônica e cabos</span><b>R$ 9.520,00</b></div>
+    <div class="stat total"><span>Investimento total</span><b>R$ 14.325,64</b></div>
+  </section>
+
+  <!-- 1 -->
+  <h2><span class="n">1</span>Bateria acústica e silenciamento <span class="sub">R$ 4.805,64</span></h2>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/D_NQ_NP_2X_679918-MLB104144944452_012026-F-bateria-d-one-rocket-dr20-bks-preto-fosco-bumbo-20.webp"></label>
+    <div class="info">
+      <h3>Bateria acústica D-One Rocket DR20 BKS</h3>
+      <p>Bateria completa, acabamento preto fosco, bumbo de 20". Base física do conjunto.</p>
+      <a href="https://produto.mercadolivre.com.br/MLB-3326980929-bateria-d-one-rocket-dr20-bks-preto-fosco-bumbo-20-_JM" target="_blank">Ver no Mercado Livre</a>
+    </div>
+    <div class="price"><div class="v">R$ 3.798,74</div></div>
+  </div>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/D_NQ_NP_2X_884066-MLB117132259184_102026-F-kit-de-pratos-p-bateria-mudo-brabo-cymbals-mute-preto-black.webp"></label>
+    <div class="info">
+      <h3>Kit de pratos mudos</h3>
+      <p>Pratos de baixo volume (Brabo Cymbals Mute, preto), para ensaio e culto sem volume excessivo.</p>
+      <a href="https://www.mercadolivre.com.br/kit-de-pratos-p-bateria-mudo-brabo-cymbals-mute-preto-black/up/MLBU4182191550?pdp_filters=item_id%3AMLB4823422927" target="_blank">Ver no Mercado Livre</a>
+    </div>
+    <div class="price"><div class="v">R$ 627,00</div></div>
+  </div>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/D_NQ_NP_2X_978634-MLB76091695492_052024-F-kit-de-peles-luen-silent-muda-bumbo-20-10--12--14-14-.webp"></label>
+    <div class="info">
+      <h3>Kit de peles mudas Luen Silent (Dudu Portes)</h3>
+      <p>Peles de malha para bumbo 20" e tons 10", 12", 14" e 14". Reduzem o som acústico e funcionam com os triggers.</p>
+      <a href="https://www.mercadolivre.com.br/kit-de-peles-luen-silent-muda-bumbo-20-10-12-14-14-/up/MLBU1747802697?pdp_filters=item_id%3AMLB4639683202" target="_blank">Ver no Mercado Livre</a>
+    </div>
+    <div class="price"><div class="v">R$ 379,90</div></div>
+  </div>
+
+  <!-- 2 -->
+  <h2><span class="n">2</span>Eletrônica e conexões <span class="sub">R$ 9.520,00</span></h2>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/D_NQ_NP_2X_700606-CBT118809863074_102026-F.webp"></label>
+    <div class="info">
+      <h3>Ddrum DDTi: drum pad e interface de gatilho</h3>
+      <p>Módulo que recebe os sinais dos triggers e envia via MIDI/USB para os timbres eletrônicos. Produto importado.</p>
+      <a href="https://www.mercadolivre.com.br/ddrum-ddti-drum-pad-e-interface-de-gatilho/p/MLB2101352181?pdp_filters=item_id%3AMLB7913460112" target="_blank">Ver no Mercado Livre</a>
+    </div>
+    <div class="price">
+      <div class="v">R$ 3.821,00</div>
+      <div class="d">Produto R$ 2.086,08<br>Impostos R$ 1.734,92</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/WhatsApp%20Image%202026-12-01%20at%2011.56.13.jpeg"></label>
+    <div class="info">
+      <h3>Triggers eDrum MIDI</h3>
+      <p>Sensores instalados nos tambores e nos pratos que transformam cada batida em sinal eletrônico.</p>
+      <a href="https://drive.google.com/file/d/1Fvi-l43QEZ0b61M7tCRUncZfHmkAp7g6/view" target="_blank">Ver proposta (Google Drive)</a>
+    </div>
+    <div class="price">
+      <div class="v">R$ 5.199,00</div>
+      <div class="d">Tambores R$ 3.050,00<br>Pratos R$ 2.149,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <label class="photo" data-src="fotos/images.jpeg"></label>
+    <div class="info">
+      <h3>Cabos para conexão</h3>
+      <p>Cabeamento entre triggers, módulo e sistema de som.</p>
+    </div>
+    <div class="price"><div class="v">R$ 500,00</div></div>
+  </div>
+
+  <!-- Resumo -->
+  <h2><span class="n">3</span>Resumo do orçamento</h2>
+  <table>
+    <thead><tr><th>Item</th><th class="r">Valor</th></tr></thead>
+    <tbody>
+      <tr><td>Bateria acústica D-One Rocket DR20 BKS</td><td class="r">R$ 3.798,74</td></tr>
+      <tr><td>Kit de pratos mudos</td><td class="r">R$ 627,00</td></tr>
+      <tr><td>Kit de peles mudas Luen Silent</td><td class="r">R$ 379,90</td></tr>
+      <tr><td>Ddrum DDTi (produto)</td><td class="r">R$ 2.086,08</td></tr>
+      <tr><td>Ddrum DDTi (impostos de importação)</td><td class="r">R$ 1.734,92</td></tr>
+      <tr><td>Triggers eDrum MIDI: tambores</td><td class="r">R$ 3.050,00</td></tr>
+      <tr><td>Triggers eDrum MIDI: pratos</td><td class="r">R$ 2.149,00</td></tr>
+      <tr><td>Cabos para conexão</td><td class="r">R$ 500,00</td></tr>
+    </tbody>
+    <tfoot><tr><td>Total</td><td class="r">R$ 14.325,64</td></tr></tfoot>
+  </table>
+
+</div>
+
+<script>
+  var icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>';
+  document.querySelectorAll('.photo').forEach(function (box) {
+    var src = box.dataset.src;
+    var input = document.createElement('input');
+    input.type = 'file'; input.accept = 'image/*';
+    var img = new Image();
+    var ph = document.createElement('div');
+    ph.className = 'ph';
+    ph.innerHTML = icon + 'Inserir foto<br><small>' + src + '</small>';
+    img.onload = function () { box.replaceChildren(img, input); };
+    img.onerror = function () { box.replaceChildren(ph, input); };
+    img.src = src;
+    input.addEventListener('change', function () {
+      if (input.files[0]) img.src = URL.createObjectURL(input.files[0]);
+    });
+    box.appendChild(input);
+  });
+</script>
+</body>
+</html>
